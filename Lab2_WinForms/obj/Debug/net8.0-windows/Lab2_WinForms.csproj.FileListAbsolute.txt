@@ -1,0 +1,14 @@
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\bin\Debug\net8.0-windows\Lab2_WinForms.exe
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\bin\Debug\net8.0-windows\Lab2_WinForms.deps.json
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\bin\Debug\net8.0-windows\Lab2_WinForms.runtimeconfig.json
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\bin\Debug\net8.0-windows\Lab2_WinForms.dll
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\bin\Debug\net8.0-windows\Lab2_WinForms.pdb
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\Lab2_WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\Lab2_WinForms.AssemblyInfoInputs.cache
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\Lab2_WinForms.AssemblyInfo.cs
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\Lab2_WinForms.csproj.CoreCompileInputs.cache
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\Lab2_WinForms.dll
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\refint\Lab2_WinForms.dll
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\Lab2_WinForms.pdb
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\Lab2_WinForms.genruntimeconfig.cache
+C:\Users\K41as\OneDrive\Desktop\Графика\Графика 2\Lab2_WinForms\Lab2_WinForms\obj\Debug\net8.0-windows\ref\Lab2_WinForms.dll
